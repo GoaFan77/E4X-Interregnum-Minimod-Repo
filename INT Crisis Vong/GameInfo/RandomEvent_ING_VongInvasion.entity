@@ -1,0 +1,74 @@
+﻿TXT2
+SinsArchiveVersion 194
+entityType "Buff"
+onReapplyDuplicateType "PrioritizeOldBuffs"
+buffStackingLimitType "ForAllPlayers"
+stackingLimit 1
+allowFirstSpawnerToStack FALSE
+buffExclusivityForAIType "NotExclusive"
+isInterruptable FALSE
+isChannelling FALSE
+numInstantActions 2
+instantAction
+	buffInstantActionType "SpawnShipsAtPlanet"
+	instantActionTriggerType "OnDelay"
+	delayTime 3600.000000
+	spawnShipsLevelCount 1
+	spawnShips
+		minFleetPoints 3000.000000
+		maxFleetPoints 3000.000000
+		requiredShipCount 6
+		requiredShip
+			type "TITAN_ING_VongKorosStrohna"
+			minCount 1
+			maxCount 1
+		requiredShip
+			type "CAPITALSHIP_ING_VongMiidRoik"
+			minCount 12
+			maxCount 12
+		requiredShip
+			type "CAPITALSHIP_ING_VongShripShpa"
+			minCount 6
+			maxCount 6
+		requiredShip
+			type "Frigate_ING_VongCarrier"
+			minCount 30
+			maxCount 30
+		requiredShip
+			type "Frigate_ING_VongLight"
+			minCount 90
+			maxCount 90
+		requiredShip
+			type "Corvette_ING_VongCorvette"
+			minCount 120
+			maxCount 120							
+		randomShipCount 0
+	spawnShipsArrivalDelayTime 7.000000
+	spawnShipsHyperspaceSpawnType "FleetBeacon"
+	shouldAdoptFirstSpawnersMinorFactionState TRUE
+	spawnShipsMinStartingHullPerc 1.000000
+	spawnShipsMaxStartingHullPerc 1.000000
+instantAction
+	buffInstantActionType "SpawnShipsAtPlanet"
+	instantActionTriggerType "OnDelay"
+	delayTime 0.000000
+	spawnShipsLevelCount 1
+	spawnShips
+		minFleetPoints 100.000000
+		maxFleetPoints 100.000000
+		requiredShipCount 1
+		requiredShip
+			type "Frigate_ING_VongScout"
+			minCount 5
+			maxCount 5
+		randomShipCount 0
+	spawnShipsArrivalDelayTime 7.000000
+	spawnShipsHyperspaceSpawnType "FleetBeacon"
+	shouldAdoptFirstSpawnersMinorFactionState TRUE
+	spawnShipsMinStartingHullPerc 1.000000
+	spawnShipsMaxStartingHullPerc 1.000000
+numPeriodicActions 0
+numOverTimeActions 0
+numEntityModifiers 0
+numEntityBoolModifiers 0
+numFinishConditions 0

@@ -115,7 +115,7 @@ Weapon
 	SynchronizedTargeting FALSE
 	PointStaggerDelay 0.500000
 	TravelSpeed 0.000000
-	Duration 2.000000
+	Duration 1.250000
 	fireConstraintType "CanAlwaysFire"
 	WeaponEffects
 		weaponType "Beam"

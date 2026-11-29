@@ -17,7 +17,7 @@ MeshData
 		Specular ffffffff
 		Emissive ffffffff
 		Glossiness 50.000000
-	NumPoints 70
+	NumPoints 72
 	Point
 		DataString "Center"
 		Position [ 0.000000 0.000000 0.000000 ]
@@ -90,14 +90,28 @@ MeshData
 			 [ -0.000000 -0.000000 1.000000 ]
 	Point
 		DataString "Ability-3"
-		Position [ -0.163461 5.069514 460.449249 ]
+		Position [ -89.268173 -4.326449 158.536346 ]
+		Orientation
+			 [ 1.000000 0.000000 -0.000000 ]
+			 [ 0.000000 1.000000 -0.000000 ]
+			 [ -0.000000 -0.000000 1.000000 ]
+	Point
+		DataString "Ability-3"
+		Position [ -169.928864 -4.326436 -9.157100 ]
 		Orientation
 			 [ 1.000000 0.000000 -0.000000 ]
 			 [ 0.000000 1.000000 -0.000000 ]
 			 [ -0.000000 -0.000000 1.000000 ]
 	Point
 		DataString "Ability-4"
-		Position [ -0.227640 -12.520926 460.449249 ]
+		Position [ 89.268173 -4.326449 158.536346 ]
+		Orientation
+			 [ 1.000000 0.000000 -0.000000 ]
+			 [ 0.000000 1.000000 -0.000000 ]
+			 [ -0.000000 -0.000000 1.000000 ]
+	Point
+		DataString "Ability-4"
+		Position [ 169.928864 -4.326436 -9.157100 ]
 		Orientation
 			 [ 1.000000 0.000000 -0.000000 ]
 			 [ 0.000000 1.000000 -0.000000 ]

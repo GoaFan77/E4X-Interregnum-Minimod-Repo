@@ -1,7 +1,7 @@
 ﻿TXT
 ParticleSimulation
 	HasInfiniteLifeTime FALSE
-	TotalLifeTime 10.000000
+	TotalLifeTime 2.000000
 	NumEmitters 3
 	EmitterType "Point"
 	EmitterContents
@@ -35,7 +35,7 @@ ParticleSimulation
 		RotateAboutCross 0.000000
 		StartTime 0.000000
 		HasInfiniteLifeTime FALSE
-		TotalLifeTime 2.500000
+		TotalLifeTime 0.700000
 		BillboardAnchor 0
 		ParticleFacing 0
 		PipelineEffectID "Particle_Additive.fx"
@@ -61,7 +61,7 @@ ParticleSimulation
 		hasEmitIntervals FALSE
 		emitIntervalRunDuration 0.000000
 		emitIntervalWaitDuration 0.000000
-		ParticleLifeTime 4.000000
+		ParticleLifeTime 0.700000
 		ParticleMinStartLinearSpeed 0.000000
 		ParticleMaxStartLinearSpeed 0.000000
 		ParticleMinStartAngularSpeed 0.000000
@@ -131,7 +131,7 @@ ParticleSimulation
 		RotateAboutCross 0.000000
 		StartTime 0.000000
 		HasInfiniteLifeTime FALSE
-		TotalLifeTime 2.500000
+		TotalLifeTime 0.700000
 		BillboardAnchor 0
 		ParticleFacing 0
 		PipelineEffectID "GS_Exhaust.fx"
