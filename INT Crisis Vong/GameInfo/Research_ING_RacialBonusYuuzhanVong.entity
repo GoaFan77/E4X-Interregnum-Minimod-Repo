@@ -1,0 +1,66 @@
+﻿TXT
+entityType "ResearchSubject"
+hudIcon "HUDICON_RESEARCHSUBJECT_BOUNTY_HUNTING"
+smallHudIcon "HUDICON_RESEARCHSUBJECT_BOUNTY_HUNTING"
+infoCardIcon ""
+NameStringID "IDS_Research_ING_RacialBonusGalacticEmpire_NAME"
+DescriptionStringID "IDS_Research_ING_RacialBonusGalacticEmpire_DESC"
+researchWindowLocation
+	block 0
+	pos [ 0 , 3 ]
+ResearchField "Diplomacy"
+Prerequisites
+	NumResearchPrerequisites 0
+	RequiredFactionNameID ""
+	RequiredCompletedResearchSubjects 0
+MinimumArtifactLevel -1
+BaseUpgradeTime 0.000000
+PerLevelUpgradeTime 0.000000
+BaseCost
+	credits 0.000000
+	metal 0.000000
+	crystal 0.000000
+PerLevelCostIncrease
+	credits 0.000000
+	metal 0.000000
+	crystal 0.000000
+Tier 0
+onlyWorksIfTierLabsExist TRUE
+MaxNumResearchLevels 0
+priority 1.000000
+researchBoolModifiers 0
+researchFloatModifiers 7
+researchModifier
+	modifierType "PlanetHealthRegenRateAdjustment"
+	baseValue 1.000000
+	perLevelValue 0.000000
+researchModifier
+	modifierType "CapitalShipWeaponTargetPerBankAdjustment"
+	baseValue 1.000000
+	perLevelValue 0.000000
+researchModifier
+	modifierType "WeaponDamageAdjustment"
+	baseValue 0.400000
+	perLevelValue 0.000000
+	linkedWeaponClass "PLASMA"
+researchModifier
+	modifierType "WeaponDamageAdjustment"
+	baseValue 0.400000
+	perLevelValue 0.000000
+	linkedWeaponClass "MISSILE"	
+researchModifier
+	modifierType "HullPointsMaxAdjustment"
+	baseValue 0.400000
+	perLevelValue 0.000000
+researchModifier
+	modifierType "HullPointsRegenAdjustment"
+	baseValue 0.666666
+	perLevelValue 0.000000
+researchModifier
+	modifierType "WeaponRateOfFireAdjustmentWhenInGravityWellBeingBombed"
+	baseValue 0.300000
+	perLevelValue 0.000000
+	linkedWeaponClass "Invalid"
+artifactPicture ""
+uniqueOverlayBrush ""
+dlcId 204880

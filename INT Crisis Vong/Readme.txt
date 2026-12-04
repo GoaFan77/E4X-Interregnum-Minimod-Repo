@@ -1,7 +1,7 @@
 ===INT Crisis Vong===
 This is a gameplay minimod for Star Wars: Interregnum. It requires Interregnum and Enhanced 4X.
 
-For those that think the Vong weren't strong enough, this minimod will help them feel powerful at all stages of the game. Vong Capitalships and Titans will start at higher levels, and the initial starting invasion is strong enough to deal with any late game fleet.
+For those that think the Vong weren't strong enough, this minimod will help them feel powerful at all stages of the game. Vong Capitalships and Titans will start at higher levels, and the initial starting invasion is strong enough to deal with any late game fleet. They are also more likely to spawn (though you have more time to prepare), and have slightly higher stats.
 
 ---Compatible With---
 Star Wars: Interregnum

@@ -12,7 +12,7 @@ numInstantActions 2
 instantAction
 	buffInstantActionType "SpawnShipsAtPlanet"
 	instantActionTriggerType "OnDelay"
-	delayTime 3600.000000
+	delayTime 4800.000000
 	spawnShipsLevelCount 1
 	spawnShips
 		minFleetPoints 3000.000000
