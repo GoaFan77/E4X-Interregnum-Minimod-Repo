@@ -1,4 +1,4 @@
- ﻿TXT
+﻿TXT
 entityType "Frigate"
 defaultAutoAttackRange "GravityWell"
 defaultAutoAttackOn TRUE

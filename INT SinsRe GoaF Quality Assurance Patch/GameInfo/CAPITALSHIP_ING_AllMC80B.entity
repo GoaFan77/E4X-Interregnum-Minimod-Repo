@@ -84,8 +84,8 @@ picture "Picture_ING_AllMC80B"
 Prerequisites
 	NumResearchPrerequisites 1
 		ResearchPrerequisite
-		Subject "Research_ING_CapitalAccess_AllMC80B"
-		Level 1			
+			Subject "Research_ING_CapitalAccess_AllMC80B"
+			Level 1			
 	RequiredFactionNameID ""
 	RequiredCompletedResearchSubjects 0
 roleType "Invalid"

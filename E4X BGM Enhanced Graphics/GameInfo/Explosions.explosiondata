@@ -901,7 +901,7 @@ explosionEffectGroup
 			location "Center"
 			particleSystemName "Explosion_Cruiser_bkg"
 			explosionSounds
-			soundCount 2
+				soundCount 2
 				sound "EXPLOSION_PLANETMODULESMALLDEATH"
 				sound "EXPLOSION_PLANETMODULESMALLDEATH_ALT1"
 		subExplosion
@@ -929,15 +929,15 @@ explosionEffectGroup
 				sound "EXPLOSION_FRIGATESHIPDEATH"
 				sound "EXPLOSION_FRIGATESHIPDEATH_ALT1"
 		subExplosion
-		type "Effect"
-		playTime 0
-		cameraShakeMaxSize 0.0
-		cameraShakeStrength 0.0
-		cameraShakeDuration 0.0
-		location "Center"
-		particleSystemName "Explosion_Flotsambig"
-		explosionSounds
-			soundCount 0
+			type "Effect"
+			playTime 0
+			cameraShakeMaxSize 0.0
+			cameraShakeStrength 0.0
+			cameraShakeDuration 0.0
+			location "Center"
+			particleSystemName "Explosion_Flotsambig"
+			explosionSounds
+				soundCount 0
 		subExplosion
 			type "Sound"
 			playTime 0.6
@@ -963,15 +963,15 @@ explosionEffectGroup
 				sound "EXPLOSION_FRIGATESHIPDEATH"
 				sound "EXPLOSION_FRIGATESHIPDEATH_ALT1"
 		subExplosion
-		type "Effect"
-		playTime 0
-		cameraShakeMaxSize 0.0
-		cameraShakeStrength 0.0
-		cameraShakeDuration 0.0
-		location "Center"
-		particleSystemName "Explosion_Flotsambig"
-		explosionSounds
-			soundCount 0
+			type "Effect"
+			playTime 0
+			cameraShakeMaxSize 0.0
+			cameraShakeStrength 0.0
+			cameraShakeDuration 0.0
+			location "Center"
+			particleSystemName "Explosion_Flotsambig"
+			explosionSounds
+				soundCount 0
 		subExplosion
 			type "Sound"
 			playTime 0.6
@@ -997,15 +997,15 @@ explosionEffectGroup
 				sound "EXPLOSION_FRIGATESHIPDEATH"
 				sound "EXPLOSION_FRIGATESHIPDEATH_ALT1"
 		subExplosion
-		type "Effect"
-		playTime 0
-		cameraShakeMaxSize 0.0
-		cameraShakeStrength 0.0
-		cameraShakeDuration 0.0
-		location "Center"
-		particleSystemName "Explosion_Flotsambig"
-		explosionSounds
-			soundCount 0
+			type "Effect"
+			playTime 0
+			cameraShakeMaxSize 0.0
+			cameraShakeStrength 0.0
+			cameraShakeDuration 0.0
+			location "Center"
+			particleSystemName "Explosion_Flotsambig"
+			explosionSounds
+				soundCount 0
 		subExplosion
 			type "Sound"
 			playTime 0.6
@@ -1058,15 +1058,15 @@ explosionEffectGroup
 				sound "EXPLOSION_FRIGATESHIPDEATH"
 				sound "EXPLOSION_FRIGATESHIPDEATH_ALT1"
 		subExplosion
-		type "Effect"
-		playTime 0
-		cameraShakeMaxSize 0.0
-		cameraShakeStrength 0.0
-		cameraShakeDuration 0.0
-		location "Center"
-		particleSystemName "Explosion_Flotsambig"
-		explosionSounds
-			soundCount 0
+			type "Effect"
+			playTime 0
+			cameraShakeMaxSize 0.0
+			cameraShakeStrength 0.0
+			cameraShakeDuration 0.0
+			location "Center"
+			particleSystemName "Explosion_Flotsambig"
+			explosionSounds
+				soundCount 0
 		subExplosion
 			type "Sound"
 			playTime 0.6
@@ -1092,15 +1092,15 @@ explosionEffectGroup
 				sound "EXPLOSION_FRIGATESHIPDEATH"
 				sound "EXPLOSION_FRIGATESHIPDEATH_ALT1"
 		subExplosion
-		type "Effect"
-		playTime 0
-		cameraShakeMaxSize 0.0
-		cameraShakeStrength 0.0
-		cameraShakeDuration 0.0
-		location "Center"
-		particleSystemName "Explosion_Flotsambig"
-		explosionSounds
-			soundCount 0
+			type "Effect"
+			playTime 0
+			cameraShakeMaxSize 0.0
+			cameraShakeStrength 0.0
+			cameraShakeDuration 0.0
+			location "Center"
+			particleSystemName "Explosion_Flotsambig"
+			explosionSounds
+				soundCount 0
 		subExplosion
 			type "Sound"
 			playTime 0.6
@@ -1126,15 +1126,15 @@ explosionEffectGroup
 				sound "EXPLOSION_FRIGATESHIPDEATH"
 				sound "EXPLOSION_FRIGATESHIPDEATH_ALT1"
 		subExplosion
-		type "Effect"
-		playTime 0
-		cameraShakeMaxSize 0.0
-		cameraShakeStrength 0.0
-		cameraShakeDuration 0.0
-		location "Center"
-		particleSystemName "Explosion_Flotsambig"
-		explosionSounds
-			soundCount 0
+			type "Effect"
+			playTime 0
+			cameraShakeMaxSize 0.0
+			cameraShakeStrength 0.0
+			cameraShakeDuration 0.0
+			location "Center"
+			particleSystemName "Explosion_Flotsambig"
+			explosionSounds
+				soundCount 0
 		subExplosion
 			type "Sound"
 			playTime 0.6
@@ -1160,15 +1160,15 @@ explosionEffectGroup
 				sound "EXPLOSION_FRIGATESHIPDEATH"
 				sound "EXPLOSION_FRIGATESHIPDEATH_ALT1"
 		subExplosion
-		type "Effect"
-		playTime 0
-		cameraShakeMaxSize 0.0
-		cameraShakeStrength 0.0
-		cameraShakeDuration 0.0
-		location "Center"
-		particleSystemName "Explosion_Flotsambig"
-		explosionSounds
-			soundCount 0
+			type "Effect"
+			playTime 0
+			cameraShakeMaxSize 0.0
+			cameraShakeStrength 0.0
+			cameraShakeDuration 0.0
+			location "Center"
+			particleSystemName "Explosion_Flotsambig"
+			explosionSounds
+				soundCount 0
 		subExplosion
 			type "Sound"
 			playTime 0.6

@@ -1007,25 +1007,25 @@ GameplayConstants
 		outlawSpawnShipsOptions
 			raceEntityName "PlayerTechRebel"
 			spawnShips
-			minFleetPoints 20.000000
-			maxFleetPoints 20.000000
-			requiredShipCount 0
-			randomShipCount 6
-			randomShip
-				type "FrigateTECHLight"
-				weight 4
-			randomShip
-				type "FrigateTECHLongRange"
-				weight 5
-			randomShip
-				type "FrigateTECHHeavy"
-				weight 6
-			randomShip
-				type "FrigateTECHAntiFighter"
-				weight 3
-			randomShip
-				type "CorvetteTECHRebel"
-				weight 2
+				minFleetPoints 20.000000
+				maxFleetPoints 20.000000
+				requiredShipCount 0
+				randomShipCount 6
+				randomShip
+					type "FrigateTECHLight"
+					weight 4
+				randomShip
+					type "FrigateTECHLongRange"
+					weight 5
+				randomShip
+					type "FrigateTECHHeavy"
+					weight 6
+				randomShip
+					type "FrigateTECHAntiFighter"
+					weight 3
+				randomShip
+					type "CorvetteTECHRebel"
+					weight 2
 				randomShip
 					type "FrigateTECHCarrier"
 					weight 1

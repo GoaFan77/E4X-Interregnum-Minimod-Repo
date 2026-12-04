@@ -90,11 +90,11 @@ Weapon
 	TravelSpeed 1450.000000
 	Duration 0.000000
 	fireConstraintType "Research"
-		researchPrerequisites
-			NumResearchPrerequisites 1
-			ResearchPrerequisite
-				Subject "Research_ING_AbilityAccess_RebelFighterTorpedoes"
-				Level 1
+	researchPrerequisites
+		NumResearchPrerequisites 1
+		ResearchPrerequisite
+			Subject "Research_ING_AbilityAccess_RebelFighterTorpedoes"
+			Level 1
 		RequiredFactionNameID ""
 		RequiredCompletedResearchSubjects 0
 	WeaponEffects

@@ -81,7 +81,7 @@ starType
 	designStringId "IDSGalaxyScenarioTypeStarPulsar"
 	orbitBodyTypeCount 1
 	orbitBodyType "PulsarStar"
-planetTypeCount 121
+planetTypeCount 122
 planetType
 	designName "WeightedNonIce"
 	designStringId "IDSGalaxyScenarioTypePlanetWeightedNonIce"
@@ -969,6 +969,11 @@ planetType
 	designStringId "IDSGalaxyScenarioTypePlanetDeadAsteroid"
 	orbitBodyTypeCount 1
 	orbitBodyType "DeadAsteroid"	
+planetType
+	designName "DeadAsteroidFair"
+	designStringId "IDSGalaxyScenarioTypePlanetDeadAsteroid"
+	orbitBodyTypeCount 1
+	orbitBodyType "DeadAsteroidFair"
 planetType
 	designName "AsteroidBelt"
 	designStringId "IDSGalaxyScenarioTypePlanetAsteroidBelt"
@@ -3663,8 +3668,8 @@ planetItemsTemplate
 				item "All:Frigate:Constructor"
 				item "All:Module:TradePortStart"
 				item "All:Frigate:Light"
- 				item "All:Frigate:Light"	
- 				item "All:Frigate:Support"
+				item "All:Frigate:Light"	
+				item "All:Frigate:Support"
 				item "All:Module:CommandCenter"
 				item "Bonus:AllianceHomeworld"
 		group
@@ -3890,8 +3895,8 @@ planetItemsTemplate
 				item "All:Module:CommandCenter"
 				item "All:Module:TradePortStart"
 				item "All:Frigate:Light"
- 				item "All:Frigate:Light"	
- 				item "All:Frigate:Support"
+				item "All:Frigate:Light"	
+				item "All:Frigate:Support"
 				item "All:Frigate:Scout"
 				item "All:Frigate:Scout"
 				item "Bonus:AllianceHomeworld"
@@ -5102,7 +5107,7 @@ planetItemsTemplate
 	groups 0
 planetItemsTemplate
 	templateName "Template:DefaultStart_DeadAsteroid"
-subTemplates 2
+	subTemplates 2
 		template "Template:DefaultHomePlanetSetup"
 		template "Template:LocalMilitia_DeadAsteroid"
 	groups 0
@@ -5228,7 +5233,7 @@ planetItemsTemplate
 	groups 0
 planetItemsTemplate
 	templateName "Template:DefaultStart_MagneticCloud"
-		subTemplates 0
+	subTemplates 0
 	groups 0
 planetItemsTemplate
 	templateName "Template:DefaultStart_Wormhole"
@@ -5852,7 +5857,7 @@ planetItemsTemplate
 				item "Emp:Corvette:Skipray"
 				item "Emp:Corvette:Skipray"
 				item "Emp:Corvette:Skipray"
-			    item "Emp:Corvette:Skipray"
+				item "Emp:Corvette:Skipray"
 				item "Emp:Module:GolanIII"
 				item "Other:Module:CloneWarsShipyard"				
 planetItemsTemplate
@@ -6202,7 +6207,7 @@ planetItemsTemplate
 				param ""
 			owner "PlanetOwner"
 			colonizeChance 0
-		items 23
+			items 23
 				item "Mil:Corvette:Skipray"
 				item "Mil:Corvette:Skipray"
 				item "Mil:Corvette:Skipray"
