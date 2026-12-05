@@ -267,7 +267,7 @@ technique RenderWithPixelShader
 {
     pass Pass0
     {          
-        VertexShader		= compile vs_1_1 RenderSceneVS_WithPixelShader();
+        VertexShader		= compile vs_3_0 RenderSceneVS_WithPixelShader();
         PixelShader			= compile ps_3_0 RenderScenePS();
         
         AlphaTestEnable		= false;

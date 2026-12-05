@@ -1538,7 +1538,7 @@ float3 RaySphere(float3 sphereCenter, float sphereRadius, float3 rayOrigin, floa
 			cotangent 								= dpyp * duvx.y + dpxp * duvy.y;
 			float tcNormalize						= pow(max(dot(tangent, tangent), dot(cotangent, cotangent)), -0.5);
 			tangent									*= tcNormalize;
-			cotangent 								*= tcNormalize; 
+			cotangent 								*= tcNormalize;
 		#else
 			tangent 								= normalize(tangentMesh);
 			cotangent								= normalize(cross(normalSphere, tangent));
@@ -1852,7 +1852,7 @@ float4 RenderSceneOceanPS(VsSceneOutput input) : COLOR0
 	float blurMipBiasAboveWater				= max(fog, cloudOpacity * 16.0);
 	fog										= max(fog, cloudOpacity);
 	
-	float blurMipBias						= max(blurMipBiasAboveWater, waterBlur);
+	float blurMipBias						= max(blurMipBiasAboveWater, waterBlur) + 1;
 
 	float4 sampleA							= 0.0;
 	float4 sampleB							= 0.0;
@@ -1862,7 +1862,7 @@ float4 RenderSceneOceanPS(VsSceneOutput input) : COLOR0
 	
 	#ifdef DETAILED_BLURS
 	//fog and water blur in one go
-	for(int m = -1; m < blurMipBias; m++)
+	for(int m = 0; m < blurMipBias; m++)
 	{	
 		float weightBlur					= saturate(blurMipBias - m);
 		weightBlurSum						+= weightBlur;
