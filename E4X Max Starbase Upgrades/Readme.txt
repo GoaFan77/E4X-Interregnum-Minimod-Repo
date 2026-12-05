@@ -1,5 +1,5 @@
 ===E4X Max Starbase Upgrades===
-This is a minimod for the Enhanced 4X Mod, compatible with Star Wars Interregnum. It increases the number of Starbase upgrade points to 20, more the enough to max out all upgrades on each Starbase.
+This is a minimod for the Enhanced 4X Mod, compatible with Star Wars Interregnum. It increases the number of Starbase upgrade points to 20, more the enough to max out all upgrades on each Starbase. The Behemoth Fortress gets 3 points, enough for all three of its upgrades.
 
 ---Compatible With---
 Enhanced 4X Mod
